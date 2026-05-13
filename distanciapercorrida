@@ -1,0 +1,25 @@
+#include <stdio.h>
+
+int main()
+{
+float distancia, velocidade_a, velocidade_b, tempo, distancia_a, distancia_b;
+printf("qual a distancia entre as duas cidades:\n");
+scanf("%f", &distancia);
+
+printf("qual a velocidade em km/h do carro A:\n");
+scanf("%f", &velocidade_a);
+
+printf("qual a velocidade em km/h do carro B:\n");
+scanf("%f", &velocidade_b);
+
+tempo = distancia/(velocidade_a+velocidade_b);
+printf("o tempo para os carros se encontrarem é de: %.2f horas\n", tempo);
+
+distancia_a = velocidade_a * tempo;
+distancia_b = velocidade_b * tempo;
+
+printf("a distancia percorrida por A até o encontro foi de: %.2f\n", distancia_a);
+printf("a distancia percorrida por B até o encontro foi de: %.2f\n", distancia_b);
+
+return 0;
+}
